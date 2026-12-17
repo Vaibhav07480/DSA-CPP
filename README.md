@@ -23,6 +23,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0704-binary-search](https://github.com/Vaibhav07480/DSA-C-/tree/main/0704-binary-search/) | Easy |
 | [0724-find-pivot-index](https://github.com/Vaibhav07480/DSA-C-/tree/main/0724-find-pivot-index/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/Vaibhav07480/DSA-C-/tree/main/0977-squares-of-a-sorted-array/) | Easy |
+| [1470-shuffle-the-array](https://github.com/Vaibhav07480/DSA-C-/tree/main/1470-shuffle-the-array/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/Vaibhav07480/DSA-C-/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1732-find-the-highest-altitude](https://github.com/Vaibhav07480/DSA-C-/tree/main/1732-find-the-highest-altitude/) | Easy |
 ## Hash Table
