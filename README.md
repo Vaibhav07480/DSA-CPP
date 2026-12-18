@@ -8,6 +8,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Vaibhav07480/DSA-C-/tree/main/0001-two-sum/) | Easy |
 | [0011-container-with-most-water](https://github.com/Vaibhav07480/DSA-C-/tree/main/0011-container-with-most-water/) | Medium |
+| [0014-longest-common-prefix](https://github.com/Vaibhav07480/DSA-C-/tree/main/0014-longest-common-prefix/) | Easy |
 | [0015-3sum](https://github.com/Vaibhav07480/DSA-C-/tree/main/0015-3sum/) | Medium |
 | [0016-3sum-closest](https://github.com/Vaibhav07480/DSA-C-/tree/main/0016-3sum-closest/) | Medium |
 | [0018-4sum](https://github.com/Vaibhav07480/DSA-C-/tree/main/0018-4sum/) | Medium |
@@ -67,6 +68,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Vaibhav07480/DSA-C-/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0014-longest-common-prefix](https://github.com/Vaibhav07480/DSA-C-/tree/main/0014-longest-common-prefix/) | Easy |
 | [0125-valid-palindrome](https://github.com/Vaibhav07480/DSA-C-/tree/main/0125-valid-palindrome/) | Easy |
 | [0344-reverse-string](https://github.com/Vaibhav07480/DSA-C-/tree/main/0344-reverse-string/) | Easy |
 ## Math
@@ -130,4 +132,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0724-find-pivot-index](https://github.com/Vaibhav07480/DSA-C-/tree/main/0724-find-pivot-index/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/Vaibhav07480/DSA-C-/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1732-find-the-highest-altitude](https://github.com/Vaibhav07480/DSA-C-/tree/main/1732-find-the-highest-altitude/) | Easy |
+## Trie
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0014-longest-common-prefix](https://github.com/Vaibhav07480/DSA-C-/tree/main/0014-longest-common-prefix/) | Easy |
 <!---LeetCode Topics End-->
