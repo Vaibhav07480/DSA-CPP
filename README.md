@@ -59,11 +59,13 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Vaibhav07480/DSA-C-/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0283-move-zeroes](https://github.com/Vaibhav07480/DSA-C-/tree/main/0283-move-zeroes/) | Easy |
 | [0344-reverse-string](https://github.com/Vaibhav07480/DSA-C-/tree/main/0344-reverse-string/) | Easy |
+| [0633-sum-of-square-numbers](https://github.com/Vaibhav07480/DSA-C-/tree/main/0633-sum-of-square-numbers/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/Vaibhav07480/DSA-C-/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Vaibhav07480/DSA-C-/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+| [0633-sum-of-square-numbers](https://github.com/Vaibhav07480/DSA-C-/tree/main/0633-sum-of-square-numbers/) | Medium |
 | [0704-binary-search](https://github.com/Vaibhav07480/DSA-C-/tree/main/0704-binary-search/) | Easy |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Vaibhav07480/DSA-C-/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
 ## String
@@ -81,6 +83,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0231-power-of-two](https://github.com/Vaibhav07480/DSA-C-/tree/main/0231-power-of-two/) | Easy |
 | [0258-add-digits](https://github.com/Vaibhav07480/DSA-C-/tree/main/0258-add-digits/) | Easy |
 | [0509-fibonacci-number](https://github.com/Vaibhav07480/DSA-C-/tree/main/0509-fibonacci-number/) | Easy |
+| [0633-sum-of-square-numbers](https://github.com/Vaibhav07480/DSA-C-/tree/main/0633-sum-of-square-numbers/) | Medium |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Vaibhav07480/DSA-C-/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
