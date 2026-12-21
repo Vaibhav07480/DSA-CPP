@@ -28,6 +28,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1470-shuffle-the-array](https://github.com/Vaibhav07480/DSA-C-/tree/main/1470-shuffle-the-array/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/Vaibhav07480/DSA-C-/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1732-find-the-highest-altitude](https://github.com/Vaibhav07480/DSA-C-/tree/main/1732-find-the-highest-altitude/) | Easy |
+| [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Vaibhav07480/DSA-C-/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -35,6 +36,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0003-longest-substring-without-repeating-characters](https://github.com/Vaibhav07480/DSA-C-/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0217-contains-duplicate](https://github.com/Vaibhav07480/DSA-C-/tree/main/0217-contains-duplicate/) | Easy |
 | [0219-contains-duplicate-ii](https://github.com/Vaibhav07480/DSA-C-/tree/main/0219-contains-duplicate-ii/) | Easy |
+| [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Vaibhav07480/DSA-C-/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -85,6 +87,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0509-fibonacci-number](https://github.com/Vaibhav07480/DSA-C-/tree/main/0509-fibonacci-number/) | Easy |
 | [0633-sum-of-square-numbers](https://github.com/Vaibhav07480/DSA-C-/tree/main/0633-sum-of-square-numbers/) | Medium |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Vaibhav07480/DSA-C-/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
+| [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Vaibhav07480/DSA-C-/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -145,4 +148,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Vaibhav07480/DSA-C-/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Vaibhav07480/DSA-C-/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
 <!---LeetCode Topics End-->
