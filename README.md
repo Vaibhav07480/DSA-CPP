@@ -36,6 +36,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0003-longest-substring-without-repeating-characters](https://github.com/Vaibhav07480/DSA-C-/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0217-contains-duplicate](https://github.com/Vaibhav07480/DSA-C-/tree/main/0217-contains-duplicate/) | Easy |
 | [0219-contains-duplicate-ii](https://github.com/Vaibhav07480/DSA-C-/tree/main/0219-contains-duplicate-ii/) | Easy |
+| [0242-valid-anagram](https://github.com/Vaibhav07480/DSA-C-/tree/main/0242-valid-anagram/) | Easy |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Vaibhav07480/DSA-C-/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
@@ -45,6 +46,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0018-4sum](https://github.com/Vaibhav07480/DSA-C-/tree/main/0018-4sum/) | Medium |
 | [0088-merge-sorted-array](https://github.com/Vaibhav07480/DSA-C-/tree/main/0088-merge-sorted-array/) | Easy |
 | [0217-contains-duplicate](https://github.com/Vaibhav07480/DSA-C-/tree/main/0217-contains-duplicate/) | Easy |
+| [0242-valid-anagram](https://github.com/Vaibhav07480/DSA-C-/tree/main/0242-valid-anagram/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/Vaibhav07480/DSA-C-/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -76,6 +78,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0003-longest-substring-without-repeating-characters](https://github.com/Vaibhav07480/DSA-C-/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0014-longest-common-prefix](https://github.com/Vaibhav07480/DSA-C-/tree/main/0014-longest-common-prefix/) | Easy |
 | [0125-valid-palindrome](https://github.com/Vaibhav07480/DSA-C-/tree/main/0125-valid-palindrome/) | Easy |
+| [0242-valid-anagram](https://github.com/Vaibhav07480/DSA-C-/tree/main/0242-valid-anagram/) | Easy |
 | [0344-reverse-string](https://github.com/Vaibhav07480/DSA-C-/tree/main/0344-reverse-string/) | Easy |
 ## Math
 | Problem Name | Difficulty |
