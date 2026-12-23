@@ -29,6 +29,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1480-running-sum-of-1d-array](https://github.com/Vaibhav07480/DSA-C-/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1732-find-the-highest-altitude](https://github.com/Vaibhav07480/DSA-C-/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Vaibhav07480/DSA-C-/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
+| [2744-find-maximum-number-of-string-pairs](https://github.com/Vaibhav07480/DSA-C-/tree/main/2744-find-maximum-number-of-string-pairs/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -38,6 +39,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0219-contains-duplicate-ii](https://github.com/Vaibhav07480/DSA-C-/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0242-valid-anagram](https://github.com/Vaibhav07480/DSA-C-/tree/main/0242-valid-anagram/) | Easy |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Vaibhav07480/DSA-C-/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
+| [2744-find-maximum-number-of-string-pairs](https://github.com/Vaibhav07480/DSA-C-/tree/main/2744-find-maximum-number-of-string-pairs/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -80,6 +82,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0125-valid-palindrome](https://github.com/Vaibhav07480/DSA-C-/tree/main/0125-valid-palindrome/) | Easy |
 | [0242-valid-anagram](https://github.com/Vaibhav07480/DSA-C-/tree/main/0242-valid-anagram/) | Easy |
 | [0344-reverse-string](https://github.com/Vaibhav07480/DSA-C-/tree/main/0344-reverse-string/) | Easy |
+| [2744-find-maximum-number-of-string-pairs](https://github.com/Vaibhav07480/DSA-C-/tree/main/2744-find-maximum-number-of-string-pairs/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -133,6 +136,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0258-add-digits](https://github.com/Vaibhav07480/DSA-C-/tree/main/0258-add-digits/) | Easy |
+| [2744-find-maximum-number-of-string-pairs](https://github.com/Vaibhav07480/DSA-C-/tree/main/2744-find-maximum-number-of-string-pairs/) | Easy |
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
