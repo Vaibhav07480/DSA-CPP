@@ -66,6 +66,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0283-move-zeroes](https://github.com/Vaibhav07480/DSA-C-/tree/main/0283-move-zeroes/) | Easy |
 | [0344-reverse-string](https://github.com/Vaibhav07480/DSA-C-/tree/main/0344-reverse-string/) | Easy |
 | [0633-sum-of-square-numbers](https://github.com/Vaibhav07480/DSA-C-/tree/main/0633-sum-of-square-numbers/) | Medium |
+| [0680-valid-palindrome-ii](https://github.com/Vaibhav07480/DSA-C-/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/Vaibhav07480/DSA-C-/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
@@ -82,6 +83,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0125-valid-palindrome](https://github.com/Vaibhav07480/DSA-C-/tree/main/0125-valid-palindrome/) | Easy |
 | [0242-valid-anagram](https://github.com/Vaibhav07480/DSA-C-/tree/main/0242-valid-anagram/) | Easy |
 | [0344-reverse-string](https://github.com/Vaibhav07480/DSA-C-/tree/main/0344-reverse-string/) | Easy |
+| [0680-valid-palindrome-ii](https://github.com/Vaibhav07480/DSA-C-/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/Vaibhav07480/DSA-C-/tree/main/2744-find-maximum-number-of-string-pairs/) | Easy |
 ## Math
 | Problem Name | Difficulty |
@@ -98,6 +100,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/Vaibhav07480/DSA-C-/tree/main/0011-container-with-most-water/) | Medium |
+| [0680-valid-palindrome-ii](https://github.com/Vaibhav07480/DSA-C-/tree/main/0680-valid-palindrome-ii/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
