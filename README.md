@@ -16,6 +16,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0027-remove-element](https://github.com/Vaibhav07480/DSA-C-/tree/main/0027-remove-element/) | Easy |
 | [0042-trapping-rain-water](https://github.com/Vaibhav07480/DSA-C-/tree/main/0042-trapping-rain-water/) | Hard |
 | [0088-merge-sorted-array](https://github.com/Vaibhav07480/DSA-C-/tree/main/0088-merge-sorted-array/) | Easy |
+| [0136-single-number](https://github.com/Vaibhav07480/DSA-C-/tree/main/0136-single-number/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Vaibhav07480/DSA-C-/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0217-contains-duplicate](https://github.com/Vaibhav07480/DSA-C-/tree/main/0217-contains-duplicate/) | Easy |
 | [0219-contains-duplicate-ii](https://github.com/Vaibhav07480/DSA-C-/tree/main/0219-contains-duplicate-ii/) | Easy |
@@ -136,6 +137,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0136-single-number](https://github.com/Vaibhav07480/DSA-C-/tree/main/0136-single-number/) | Easy |
 | [0231-power-of-two](https://github.com/Vaibhav07480/DSA-C-/tree/main/0231-power-of-two/) | Easy |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Vaibhav07480/DSA-C-/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
 ## Simulation
