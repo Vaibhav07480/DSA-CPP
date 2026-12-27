@@ -29,6 +29,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1470-shuffle-the-array](https://github.com/Vaibhav07480/DSA-C-/tree/main/1470-shuffle-the-array/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/Vaibhav07480/DSA-C-/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1732-find-the-highest-altitude](https://github.com/Vaibhav07480/DSA-C-/tree/main/1732-find-the-highest-altitude/) | Easy |
+| [1814-count-nice-pairs-in-an-array](https://github.com/Vaibhav07480/DSA-C-/tree/main/1814-count-nice-pairs-in-an-array/) | Medium |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Vaibhav07480/DSA-C-/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/Vaibhav07480/DSA-C-/tree/main/2744-find-maximum-number-of-string-pairs/) | Easy |
 ## Hash Table
@@ -40,6 +41,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0217-contains-duplicate](https://github.com/Vaibhav07480/DSA-C-/tree/main/0217-contains-duplicate/) | Easy |
 | [0219-contains-duplicate-ii](https://github.com/Vaibhav07480/DSA-C-/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0242-valid-anagram](https://github.com/Vaibhav07480/DSA-C-/tree/main/0242-valid-anagram/) | Easy |
+| [1814-count-nice-pairs-in-an-array](https://github.com/Vaibhav07480/DSA-C-/tree/main/1814-count-nice-pairs-in-an-array/) | Medium |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Vaibhav07480/DSA-C-/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/Vaibhav07480/DSA-C-/tree/main/2744-find-maximum-number-of-string-pairs/) | Easy |
 ## Sorting
@@ -99,6 +101,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0509-fibonacci-number](https://github.com/Vaibhav07480/DSA-C-/tree/main/0509-fibonacci-number/) | Easy |
 | [0633-sum-of-square-numbers](https://github.com/Vaibhav07480/DSA-C-/tree/main/0633-sum-of-square-numbers/) | Medium |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Vaibhav07480/DSA-C-/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
+| [1814-count-nice-pairs-in-an-array](https://github.com/Vaibhav07480/DSA-C-/tree/main/1814-count-nice-pairs-in-an-array/) | Medium |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Vaibhav07480/DSA-C-/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
@@ -166,5 +169,6 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1814-count-nice-pairs-in-an-array](https://github.com/Vaibhav07480/DSA-C-/tree/main/1814-count-nice-pairs-in-an-array/) | Medium |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Vaibhav07480/DSA-C-/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
 <!---LeetCode Topics End-->
