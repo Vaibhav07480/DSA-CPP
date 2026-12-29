@@ -39,6 +39,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0001-two-sum](https://github.com/Vaibhav07480/DSA-C-/tree/main/0001-two-sum/) | Easy |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Vaibhav07480/DSA-C-/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0013-roman-to-integer](https://github.com/Vaibhav07480/DSA-C-/tree/main/0013-roman-to-integer/) | Easy |
+| [0202-happy-number](https://github.com/Vaibhav07480/DSA-C-/tree/main/0202-happy-number/) | Easy |
 | [0217-contains-duplicate](https://github.com/Vaibhav07480/DSA-C-/tree/main/0217-contains-duplicate/) | Easy |
 | [0219-contains-duplicate-ii](https://github.com/Vaibhav07480/DSA-C-/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0242-valid-anagram](https://github.com/Vaibhav07480/DSA-C-/tree/main/0242-valid-anagram/) | Easy |
@@ -70,6 +71,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0088-merge-sorted-array](https://github.com/Vaibhav07480/DSA-C-/tree/main/0088-merge-sorted-array/) | Easy |
 | [0125-valid-palindrome](https://github.com/Vaibhav07480/DSA-C-/tree/main/0125-valid-palindrome/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Vaibhav07480/DSA-C-/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+| [0202-happy-number](https://github.com/Vaibhav07480/DSA-C-/tree/main/0202-happy-number/) | Easy |
 | [0283-move-zeroes](https://github.com/Vaibhav07480/DSA-C-/tree/main/0283-move-zeroes/) | Easy |
 | [0344-reverse-string](https://github.com/Vaibhav07480/DSA-C-/tree/main/0344-reverse-string/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/Vaibhav07480/DSA-C-/tree/main/0349-intersection-of-two-arrays/) | Easy |
@@ -101,6 +103,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0009-palindrome-number](https://github.com/Vaibhav07480/DSA-C-/tree/main/0009-palindrome-number/) | Easy |
 | [0013-roman-to-integer](https://github.com/Vaibhav07480/DSA-C-/tree/main/0013-roman-to-integer/) | Easy |
 | [0050-powx-n](https://github.com/Vaibhav07480/DSA-C-/tree/main/0050-powx-n/) | Medium |
+| [0202-happy-number](https://github.com/Vaibhav07480/DSA-C-/tree/main/0202-happy-number/) | Easy |
 | [0231-power-of-two](https://github.com/Vaibhav07480/DSA-C-/tree/main/0231-power-of-two/) | Easy |
 | [0258-add-digits](https://github.com/Vaibhav07480/DSA-C-/tree/main/0258-add-digits/) | Easy |
 | [0509-fibonacci-number](https://github.com/Vaibhav07480/DSA-C-/tree/main/0509-fibonacci-number/) | Easy |
@@ -176,4 +179,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [1814-count-nice-pairs-in-an-array](https://github.com/Vaibhav07480/DSA-C-/tree/main/1814-count-nice-pairs-in-an-array/) | Medium |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Vaibhav07480/DSA-C-/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
+## Floyd's Cycle Finding Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0202-happy-number](https://github.com/Vaibhav07480/DSA-C-/tree/main/0202-happy-number/) | Easy |
 <!---LeetCode Topics End-->
