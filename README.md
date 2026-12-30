@@ -44,6 +44,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0219-contains-duplicate-ii](https://github.com/Vaibhav07480/DSA-C-/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0242-valid-anagram](https://github.com/Vaibhav07480/DSA-C-/tree/main/0242-valid-anagram/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/Vaibhav07480/DSA-C-/tree/main/0349-intersection-of-two-arrays/) | Easy |
+| [0771-jewels-and-stones](https://github.com/Vaibhav07480/DSA-C-/tree/main/0771-jewels-and-stones/) | Easy |
 | [1814-count-nice-pairs-in-an-array](https://github.com/Vaibhav07480/DSA-C-/tree/main/1814-count-nice-pairs-in-an-array/) | Medium |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Vaibhav07480/DSA-C-/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/Vaibhav07480/DSA-C-/tree/main/2744-find-maximum-number-of-string-pairs/) | Easy |
@@ -96,6 +97,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0242-valid-anagram](https://github.com/Vaibhav07480/DSA-C-/tree/main/0242-valid-anagram/) | Easy |
 | [0344-reverse-string](https://github.com/Vaibhav07480/DSA-C-/tree/main/0344-reverse-string/) | Easy |
 | [0680-valid-palindrome-ii](https://github.com/Vaibhav07480/DSA-C-/tree/main/0680-valid-palindrome-ii/) | Easy |
+| [0771-jewels-and-stones](https://github.com/Vaibhav07480/DSA-C-/tree/main/0771-jewels-and-stones/) | Easy |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/Vaibhav07480/DSA-C-/tree/main/2744-find-maximum-number-of-string-pairs/) | Easy |
 ## Math
 | Problem Name | Difficulty |
